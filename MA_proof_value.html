@@ -412,8 +412,8 @@ circle{fill:none;stroke-width:3;stroke-linecap:round;}
         <strong>解法のポイント</strong>
         3a − 3b − 5 = 3(a − b) − 5 と変形します。<br>
         a − b = 4 を代入して，3 × 4 − 5 = 7 となります。<br><br>
-        ✅ 選択肢①と②は同じ式ですが，②が「これが正しい手順」と明示している完全な解答です。<br>
-        ✅ 選択肢③は −5 を 3 のカッコの中に入れてしまっており誤りです。
+        ✅ 選択肢①と③は −5 を 3 のカッコの中に入れてしまっており誤りです（3(a − b − 5) = 3a − 3b − 15 となり，もとの式と違います）。<br>
+        ✅ 選択肢④は変形せずに代入しており，a と b が別々のままなので正確ではありません。
       </div>
       <div class="abc-wrap"><div class="abc-lbl">理解度をマークしてください</div><div class="abc-row">
         <button class="abc-btn abc-A" id="q2-mA" onclick="setMark('q2m','A')">✅ A<span>わかった</span></button>
@@ -570,8 +570,8 @@ circle{fill:none;stroke-width:3;stroke-linecap:round;}
 </div>
 
 <div class="unit-nav" id="unit-nav" style="display:flex;">
-  <div class="unit-nav-row"><a href="index_MA.html" class="unav-btn unav-index">📋 単元表に戻る</a></div>
-  <div class="unit-nav-row"><a href="MA_proof_consecutive.html" class="unav-btn unav-prev">← 連続する整数の証明</a><a href="#" class="unav-btn unav-next">次へ →</a></div>
+  <div class="unit-nav-row"><a href="MA_proof_index.html" class="unav-btn unav-index">📋 単元表に戻る</a></div>
+  <div class="unit-nav-row"><a href="MA_proof_consecutive.html" class="unav-btn unav-prev">← 連続する整数の証明</a><a href="MA_proof_digits.html" class="unav-btn unav-next">2桁・3桁の整数の証明 →</a></div>
 </div>
 </main>
 
@@ -601,5 +601,8 @@ function resetQ(qid){delete answered[qid];stopTimer(qid);delete timers[qid];if(q
 <div class="index-footer">
   <a href="MA_proof_index.html" class="index-footer-btn">📋 単元表に戻る</a>
 </div>
+<!-- vx-pop -->
+<script src="vx_MA_proof_value.js?v=1"></script>
+<script src="lib/vx-pop.js?v=1"></script>
 </body>
 </html>

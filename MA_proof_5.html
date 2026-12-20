@@ -410,8 +410,8 @@ n は整数ですから，2n + 1 も必ず整数です。<br><br>
     </div>
     </div><div class="timer-msg">自力で考えてみましょう。<span class="goal">目標 3分以内</span></div></div>
     <div class="choices" id="ch-q2">
-      <button class="ch" onclick="ans('q2',0,1)"><span class="cnum">1</span>5(2n + 3)</button>
-      <button class="ch" onclick="ans('q2',1,1)"><span class="cnum">2</span>5(2n + 3) ✓<br><small style="font-size:11px;color:var(--text2);">←式はこれ，「整数」は 2n+3</small></button>
+      <button class="ch" onclick="ans('q2',0,1)"><span class="cnum">1</span>5(10n + 3)</button>
+      <button class="ch" onclick="ans('q2',1,1)"><span class="cnum">2</span>5(2n + 3)</button>
       <button class="ch" onclick="ans('q2',2,1)"><span class="cnum">3</span>5(n + 3)</button>
       <button class="ch" onclick="ans('q2',3,1)"><span class="cnum">4</span>5(2n + 15)</button>
     </div>
@@ -421,8 +421,8 @@ n は整数ですから，2n + 1 も必ず整数です。<br><br>
       <div class="point-box">
         <strong>解法のポイント</strong>
         10n + 15 = 5(2n + 3) と変形します。2n + 3 は整数なので，5の倍数といえます。<br>
-        選択肢①は式だけで，「整数」の部分（2n+3）がセットになっていません。<br>
-        選択肢②が「式」と「整数の確認」の両方が正確に対応しています。
+        選択肢①は 10n を 5 でわり忘れています（10n = 5 × 2n なので，カッコの中は 2n です）。<br>
+        選択肢②の 5(2n + 3) が正しい形で，カッコの中の 2n + 3 は整数です。
       </div>
       <div class="abc-wrap"><div class="abc-lbl">理解度をマークしてください</div><div class="abc-row">
         <button class="abc-btn abc-A" id="q2-mA" onclick="setMark('q2m','A')">✅ A<span>わかった</span></button>
@@ -570,8 +570,8 @@ n は整数ですから，2n + 1 も必ず整数です。<br><br>
 </div>
 
 <div class="unit-nav" id="unit-nav" style="display:flex;">
-  <div class="unit-nav-row"><a href="index_MA.html" class="unav-btn unav-index">📋 単元表に戻る</a></div>
-  <div class="unit-nav-row"><a href="#" class="unav-btn unav-prev">← 前の単元</a><a href="#" class="unav-btn unav-next">次へ →</a></div>
+  <div class="unit-nav-row"><a href="MA_proof_index.html" class="unav-btn unav-index">📋 単元表に戻る</a></div>
+  <div class="unit-nav-row"><a href="moji_lesson.html" class="unav-btn unav-prev">← 文字について解く</a><a href="MA_proof_3.html" class="unav-btn unav-next">3の倍数の証明 →</a></div>
 </div>
 </main>
 
@@ -765,5 +765,8 @@ function resetQ(qid){
 <div class="index-footer">
   <a href="MA_proof_index.html" class="index-footer-btn">📋 単元表に戻る</a>
 </div>
+<!-- vx-pop -->
+<script src="vx_MA_proof_5.js?v=1"></script>
+<script src="lib/vx-pop.js?v=1"></script>
 </body>
 </html>

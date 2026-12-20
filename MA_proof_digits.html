@@ -422,24 +422,15 @@ circle{fill:none;stroke-width:3;stroke-linecap:round;}
     </div>
     <button class="hint-toggle" onclick="toggleHint('h2')">💡 ヒントを見る</button>
     <div class="hint-box" id="h2">
-      (100a + 10b + c) + (100c + 10b + a)<br>
-      = 101a + 20b + 101c<br>
-      = 101(a + c) + 20b<br>
-      ← これでは11の倍数にならない…<br><br>
-      正しくは：<br>
-      = 100a + 10b + c + 100c + 10b + a<br>
-      = 101a + 20b + 101c<br>
-      = 101(a + c) + 20b<br>
-      ← 11で割ると 101 = 11×9 + 2 なので割り切れない...<br><br>
-      💡 実は和ではなく差を使う問題が正しいです。<br>
+      2つの3桁の整数の差を計算します。十の位の 10b は，ひき算で消えます。<br>
       (100a + 10b + c) − (100c + 10b + a)<br>
-      = 99a − 99c = 99(a − c) = 9 × 11(a − c)<br>
-      → 9の倍数かつ11の倍数！
+      = 99a − 99c<br>
+      99 でくくると 99 × (整数) の形になります。99 = 9 × 11 です。
     </div>
     <div class="choices" id="ch-q2">
       <button class="ch" onclick="ans('q2',0,2)"><span class="cnum">1</span>101(a + c) + 20b</button>
-      <button class="ch" onclick="ans('q2',1,2)"><span class="cnum">2</span>99(a − c)<br><small>（差の場合）</small></button>
-      <button class="ch" onclick="ans('q2',2,2)"><span class="cnum">3</span>99(a − c)<br><small>← これが差の正しい形<br>9×11(a−c) = 9の倍数かつ11の倍数</small></button>
+      <button class="ch" onclick="ans('q2',1,2)"><span class="cnum">2</span>99(a + c)</button>
+      <button class="ch" onclick="ans('q2',2,2)"><span class="cnum">3</span>99(a − c)</button>
       <button class="ch" onclick="ans('q2',3,2)"><span class="cnum">4</span>11(a + c) + 20b</button>
     </div>
     <div class="fb-ok" id="fb-ok-q2"><span class="fb-icon">🎉</span><span class="fb-text">正解！すばらしいです！<span class="fb-sub">99(a−c) = 9×11(a−c) の形をつかめましたね ✨</span></span></div>
@@ -547,7 +538,7 @@ circle{fill:none;stroke-width:3;stroke-linecap:round;}
         <strong>解法のポイント</strong>
         (10a+b) − (10b+a) = 9a − 9b = 9(a−b) と変形します。<br>
         a − b は整数だから，9の倍数といえます。<br><br>
-        ✅ 選択肢①は符号の誤りです（−10b+b ではなく −10b+b = −9b なので，a+b ではなく a−b）。<br>
+        ✅ 選択肢①は符号の誤りです（b − 10b = −9b なので，9a + 9b ではなく 9a − 9b です）。<br>
         ✅ 選択肢②は係数が誤り（10−1=9 なのに11になっています）。<br>
         ✅ 選択肢④は 9 でくくっておらず，証明として不完全です。<br>
         ✅ 選択肢③が <span class="form-hl-teal">9(a−b)</span> という完全な形です。
@@ -604,8 +595,8 @@ circle{fill:none;stroke-width:3;stroke-linecap:round;}
 </div>
 
 <div class="unit-nav" id="unit-nav" style="display:flex;">
-  <div class="unit-nav-row"><a href="index_MA.html" class="unav-btn unav-index">📋 単元表に戻る</a></div>
-  <div class="unit-nav-row"><a href="MA_proof_value.html" class="unav-btn unav-prev">← 式の値の証明</a><a href="#" class="unav-btn unav-next">次へ →</a></div>
+  <div class="unit-nav-row"><a href="MA_proof_index.html" class="unav-btn unav-index">📋 単元表に戻る</a></div>
+  <div class="unit-nav-row"><a href="MA_proof_value.html" class="unav-btn unav-prev">← 式の値の証明</a><a href="MA_proof_divisibility.html" class="unav-btn unav-next">整数の性質・倍数判定 →</a></div>
 </div>
 </main>
 
@@ -635,5 +626,8 @@ function resetQ(qid){delete answered[qid];stopTimer(qid);delete timers[qid];if(q
 <div class="index-footer">
   <a href="MA_proof_index.html" class="index-footer-btn">📋 単元表に戻る</a>
 </div>
+<!-- vx-pop -->
+<script src="vx_MA_proof_digits.js?v=1"></script>
+<script src="lib/vx-pop.js?v=1"></script>
 </body>
 </html>

@@ -383,35 +383,32 @@ n は整数ですから，2n + 1 は <span class="form-hl">2 × (整数) + 1</sp
     <div class="clabel pr">演習 第2問</div>
     <div class="q-text">
       連続する2つの整数の積は，偶数であることを証明します。<br>
-      次の証明の（　　）にあてはまる式を選んでください。<br><br>
+      次の証明の（　　）にあてはまる理由を選んでください。<br><br>
       <div class="proof-box">
         <div class="proof-title">【証明】</div>
         連続する2つの整数のうち，小さいほうを n（n は整数）とおく。<br>
         大きいほうは n + 1 と表せる。<br><br>
-        n(n + 1)<br>
-        = <strong>（　　）</strong><br><br>
-        （　　）のカッコの中は整数だから，連続する2つの整数の積は偶数である。　■
+        2つの整数の積は n(n + 1) である。<br>
+        <strong>（　　）</strong><br><br>
+        ゆえに，連続する2つの整数の積は偶数である。　■
       </div>
     </div>
     <div class="point-box">
       <strong>📌 着眼点</strong>
-      n(n + 1) + 1 を展開・整理しましょう。<br>
-      整理した後，<span class="form-hl">(整数)²</span> の形に因数分解できるか確認しましょう。
+      連続する2つの整数は，偶数と奇数が交互に並んでいます。<br>
+      n と n + 1 のどちらかは，必ず偶数です。
     </div>
     <button class="hint-toggle" onclick="toggleHint('h2')">💡 ヒントを見る</button>
     <div class="hint-box" id="h2">
-      n(n + 1) を展開すると n² + n = n(n + 1) のままですが，<br>
-      n が偶数のとき：n = 2k とおくと 2k(2k+1) = 2 × k(2k+1)<br>
-      n が奇数のとき：n + 1 = 2k とおくと n × 2k = 2 × nk<br>
-      どちらも 2 の倍数になります。<br>
-      実は n と n + 1 は連続しているので，必ず一方が偶数です。<br>
-      → 積は必ず 2 の倍数（偶数）になります。
+      n が偶数のとき：n が偶数なので，積 n(n + 1) は偶数です。<br>
+      n が奇数のとき：n + 1 が偶数なので，積 n(n + 1) は偶数です。<br>
+      偶数に整数をかけると，必ず偶数になります。
     </div>
     <div class="choices" id="ch-q2">
-      <button class="ch" onclick="ans('q2',0,1)"><span class="cnum">1</span>n² + n<br><small>（くくらずに終わり）</small></button>
-      <button class="ch" onclick="ans('q2',1,1)"><span class="cnum">2</span>n(n + 1)<br><small>n+1 は整数 → よって偶数</small></button>
-      <button class="ch" onclick="ans('q2',2,1)"><span class="cnum">3</span>2(n² + 1)</button>
-      <button class="ch" onclick="ans('q2',3,1)"><span class="cnum">4</span>n(n − 1)</button>
+      <button class="ch" onclick="ans('q2',0,1)"><span class="cnum">1</span>n(n + 1) = n² + n だから，積は偶数である。</button>
+      <button class="ch" onclick="ans('q2',1,1)"><span class="cnum">2</span>n と n + 1 は連続する整数だから，一方は必ず偶数である。よって，積は偶数である。</button>
+      <button class="ch" onclick="ans('q2',2,1)"><span class="cnum">3</span>n + 1 は整数だから，積は偶数である。</button>
+      <button class="ch" onclick="ans('q2',3,1)"><span class="cnum">4</span>n(n + 1) = 2(n² + 1) だから，積は偶数である。</button>
     </div>
     <div class="fb-ok" id="fb-ok-q2"><span class="fb-icon">🎉</span><span class="fb-text">正解！すばらしいです！<span class="fb-sub">n(n+1) の形で偶数の証明ができましたね ✨</span></span></div>
     <div class="fb-ng" id="fb-ng-q2"><span class="fb-icon">😢</span><span class="fb-text">おしい！もう少しです！<span class="fb-sub">💡 n と n+1 は連続しているので必ず一方が偶数です</span></span><button class="reset-btn" onclick="resetQ('q2')">🔄 もう一度</button></div>
@@ -420,8 +417,10 @@ n は整数ですから，2n + 1 は <span class="form-hl">2 × (整数) + 1</sp
         <strong>解法のポイント</strong>
         n(n + 1) は，n と n + 1 が連続する整数の積です。<br>
         連続する2つの整数のうち必ず一方が偶数ですから，積は 2 の倍数，つまり偶数です。<br>
-        選択肢②が「n(n+1)，n+1 は整数 → よって偶数」という完全な証明の形です。<br><br>
-        ✅ 選択肢①は n²+n と展開しただけで，偶数の形（2×整数）になっていません。
+        選択肢②が正しい理由です。<br><br>
+        ✅ 選択肢①は展開しただけで，偶数である理由になっていません。<br>
+        ✅ 選択肢③の「整数だから」だけでは，偶数とはいえません（奇数も整数です）。<br>
+        ✅ 選択肢④は展開がまちがっています。n(n + 1) = n² + n です。
       </div>
       <div class="abc-wrap"><div class="abc-lbl">理解度をマークしてください</div><div class="abc-row">
         <button class="abc-btn abc-A" id="q2-mA" onclick="setMark('q2m','A')">✅ A<span>わかった</span></button>
@@ -434,10 +433,10 @@ n は整数ですから，2n + 1 は <span class="form-hl">2 × (整数) + 1</sp
   <div class="card kai-card" id="kai-q2">
     <div class="clabel kai">段階解説</div>
     <div id="q2-s0" class="exp-box" style="display:none">
-      <h4>STEP 1　式を展開しましょう</h4>
-      <p>n(n + 1) + 1<br>
-= n² + n + 1<br><br>
-まず n(n+1) を展開して n²+n とし，そこに +1 を加えます。</p>
+      <h4>STEP 1　積を式で表しましょう</h4>
+      <p>小さいほうを n とおくと，大きいほうは n + 1 です。<br>
+2つの整数の積は n(n + 1) です。<br><br>
+展開すると n² + n になりますが，このままでは偶数かどうかわかりません。</p>
     </div>
     <div id="q2-s1" class="exp-box blue" style="display:none">
       <h4>STEP 2　なぜ偶数といえるのかを確認しましょう <span class="pt-label">ポイント</span></h4>
@@ -451,7 +450,6 @@ n は整数ですから，2n + 1 は <span class="form-hl">2 × (整数) + 1</sp
       <h4>STEP 3　結論を書きましょう</h4>
       <p>n，n+1 は連続する整数なので，一方は必ず偶数です。<br>
 ですから，積 n(n+1) は必ず偶数です。<br><br>
-n+1 は整数ですから，n(n+1) は <span class="form-hl">2 × (整数)</span> の形で表せます。<br>
 ゆえに，連続する2つの整数の積は<strong>偶数</strong>です。　■</p>
       <div class="proof-box" style="margin-top:.9rem;">
         <div class="proof-title">【証明】</div>
@@ -570,8 +568,8 @@ n + 1 は連続する3つの整数の<strong>中央の整数</strong>です。<b
 </div>
 
 <div class="unit-nav" id="unit-nav" style="display:flex;">
-  <div class="unit-nav-row"><a href="index_MA.html" class="unav-btn unav-index">📋 単元表に戻る</a></div>
-  <div class="unit-nav-row"><a href="MA_proof_even_odd.html" class="unav-btn unav-prev">← 偶数・奇数の証明</a><a href="#" class="unav-btn unav-next">次へ →</a></div>
+  <div class="unit-nav-row"><a href="MA_proof_index.html" class="unav-btn unav-index">📋 単元表に戻る</a></div>
+  <div class="unit-nav-row"><a href="MA_proof_even_odd.html" class="unav-btn unav-prev">← 偶数・奇数の証明</a><a href="MA_proof_value.html" class="unav-btn unav-next">式の値の証明 →</a></div>
 </div>
 </main>
 
@@ -601,5 +599,8 @@ function resetQ(qid){delete answered[qid];stopTimer(qid);delete timers[qid];if(q
 <div class="index-footer">
   <a href="MA_proof_index.html" class="index-footer-btn">📋 単元表に戻る</a>
 </div>
+<!-- vx-pop -->
+<script src="vx_MA_proof_consecutive.js?v=1"></script>
+<script src="lib/vx-pop.js?v=1"></script>
 </body>
 </html>
